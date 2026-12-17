@@ -358,7 +358,7 @@ CREATE INDEX idx_fin_tx_accrual_date ON financial_transactions (accrual_date, ma
 
 ---
 
-# Задание №2. Развитие системы и эксплуатация
+# Задание №2. Разработка работающего прототипа
 
 Веб-прототип для селлера маркетплейсов (Ozon / Wildberries): **Python 3.11+ (FastAPI) + SQLite + чистый HTML / Tailwind CSS (CDN) + Vanilla JS + Pytest**.
 
